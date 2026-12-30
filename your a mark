@@ -3893,8 +3893,8 @@ end
 
 resolverText.Visible = tintwareSTATE22.ResolverEnabled == true
 bulletTpText.Visible = tintwareSTATE22.BulletTpEnabled == true
-mainText.Text = "niggaware"
-subText.Text = "by nigga"
+mainText.Text = "jews"
+subText.Text = "by jew"
 mainText.Visible = true
 subText.Visible = true
 f10()
