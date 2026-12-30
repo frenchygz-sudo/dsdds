@@ -186,7 +186,7 @@ localPlayer:Kick("you dont have access bitch ass nigga add tint392 on discord fo
 return
 end
 
-local v97 = getClientId == "EA46F716-08F5-48CC-A62E-991A7215E4CA"
+local v97 = getClientId == "C17956A4-0C3E-426D-AA4B-51552804F013"
 
 if not getgenv().__TINTWARE_STATE__ then
     getgenv().__TINTWARE_STATE__ = {
@@ -3893,10 +3893,10 @@ end
 
 resolverText.Visible = tintwareSTATE22.ResolverEnabled == true
 bulletTpText.Visible = tintwareSTATE22.BulletTpEnabled == true
-mainText.Text = "jews"
-subText.Text = "by jew"
-mainText.Visible = true
-subText.Visible = true
+mainText.Text = "tintware"
+subText.Text = "by tint392 on discord"
+mainText.Visible = false
+subText.Visible = false
 f10()
 
 if p55 then
