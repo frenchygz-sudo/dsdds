@@ -180,13 +180,13 @@ local v96 = game
 local getClientId = v96:GetService("RbxAnalyticsService"):GetClientId()
 
 if not ({
-["C17956A4-0C3E-426D-AA4B-51552804F013"] = true, ["AF155303-7284-49CC-A205-7FC025BFC92C"] = true, ["3919181D-F18B-4652-A367-48347AE6002B"] = true, ["E45A18F0-15DF-471D-AB69-3FC95DF4B580"] = true, ["ecc817f0-69dc-4ce0-a99c-5f51cf1cf24d"] = true, ["EA46F716-08F5-48CC-A62E-991A7215E4CA"] = true, [""] = true, })[getClientId] then
+["C17956A4-0C3E-426D-AA4B-51552804F013"] = true, ["3919181D-F18B-4652-A367-48347AE6002B"] = true, ["D45BDEAD-A364-40EE-A518-A16CF5DE8CFB"] = true, ["E45A18F0-15DF-471D-AB69-3FC95DF4B580"] = true, ["ecc817f0-69dc-4ce0-a99c-5f51cf1cf24d"] = true, ["EA46F716-08F5-48CC-A62E-991A7215E4CA"] = true, [""] = true, })[getClientId] then
 local localPlayer = players.LocalPlayer
 localPlayer:Kick("you dont have access bitch ass nigga add tint392 on discord for access")
 return
 end
 
-local v97 = getClientId == "C17956A4-0C3E-426D-AA4B-51552804F013"
+local v97 = getClientId == "EA46F716-08F5-48CC-A62E-991A7215E4CA"
 
 if not getgenv().__TINTWARE_STATE__ then
     getgenv().__TINTWARE_STATE__ = {
@@ -3895,8 +3895,8 @@ resolverText.Visible = tintwareSTATE22.ResolverEnabled == true
 bulletTpText.Visible = tintwareSTATE22.BulletTpEnabled == true
 mainText.Text = "tintware"
 subText.Text = "by tint392 on discord"
-mainText.Visible = false
-subText.Visible = false
+mainText.Visible = true
+subText.Visible = true
 f10()
 
 if p55 then
