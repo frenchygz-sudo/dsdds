@@ -187,7 +187,7 @@ localPlayer:Kick("you dont have access bitch ass nigga add tint392 on discord fo
 return
 end
 
-local v97 = getClientId == "C17956A4-0C3E-426D-AA4B-51552804F013"
+local v97 = getClientId == "3919181D-F18B-4652-A367-48347AE6002B"
 
 if not getgenv().__TINTWARE_STATE__ then
     getgenv().__TINTWARE_STATE__ = {
